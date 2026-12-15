@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Personalizá tu café y elegí algo rico para acompañarlo en MAX CAFÉ.">
+  <title>Armá tu café | MAX CAFÉ</title>
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <script src="assets/js/personalizador.js" defer></script>
+</head>
+<body>
+<header class="header"><div class="header__inner container">
+  <a class="logo" href="index.html"><span class="logo__mark">M.</span><span class="logo__text">MAX CAFÉ<small>COFFEE HOUSE · 🐾</small></span></a>
+  <nav class="nav" aria-label="Navegación principal"><ul class="nav__list">
+    <li><a class="nav__link" href="index.html">Inicio</a></li><li><a class="nav__link nav__link--active" href="menu.html" aria-current="page">Menú</a></li><li><a class="nav__link" href="nosotros.html">Nosotros</a></li><li><a class="nav__link" href="galeria.html">Galería</a></li><li><a class="nav__link nav__link--button" href="contacto.html">Contacto</a></li>
+  </ul></nav>
+</div></header>
+<main>
+<section class="page-hero page-hero--menu"><div class="container"><p class="eyebrow">EL MENÚ DE MAX · 🐈</p><h1 class="page-hero__title">Tu café,<br><em>tus reglas.</em></h1><p>Elegí cada detalle, sumá algo rico y mirá cómo toma forma tu pedido.</p></div></section>
+<section class="coffee-lab section"><div class="container">
+  <div class="coffee-lab__heading"><p class="eyebrow">MAX CAFÉ LAB · EXPERIENCIA INTERACTIVA</p><h2 class="section-title">Diseñá tu <em>taza ideal.</em></h2><p>Personalizá tu bebida, elegí acompañamientos y calculá el total en el momento.</p></div>
+  <div class="coffee-builder" id="coffee-builder">
+    <div class="builder-controls">
+      <fieldset class="builder-group"><legend><span>01</span> Elegí tu leche</legend><div class="choice-grid choice-grid--photo">
+        <label class="choice choice--photo"><input type="radio" name="leche" value="entera" data-extra="0" checked><img src="https://images.unsplash.com/photo-1550583724-b2692b85b150?w=320&auto=format&fit=crop&q=80" alt="Vaso de leche"><b>Leche entera</b><small>Incluida</small></label>
+        <label class="choice choice--photo"><input type="radio" name="leche" value="avena" data-extra="400"><img src="https://images.unsplash.com/photo-1600788886242-5c96aabe3757?w=320&auto=format&fit=crop&q=80" alt="Avena"><b>Avena</b><small>+ $400</small></label>
+        <label class="choice choice--photo"><input type="radio" name="leche" value="almendra" data-extra="500"><img src="https://images.unsplash.com/photo-1505576399273-565b52d4ac71?w=320&auto=format&fit=crop&q=80" alt="Almendras"><b>Almendras</b><small>+ $500</small></label>
+        <label class="choice choice--photo"><input type="radio" name="leche" value="coco" data-extra="500"><img src="https://images.unsplash.com/photo-1581453883354-7f9b6a2c8c7b?w=320&auto=format&fit=crop&q=80" alt="Coco"><b>Coco</b><small>+ $500</small></label>
+        <label class="choice choice--photo"><input type="radio" name="leche" value="sin" data-extra="0"><img src="https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?w=320&auto=format&fit=crop&q=80" alt="Café negro"><b>Sin leche</b><small>Incluida</small></label>
+      </div></fieldset>
+      <fieldset class="builder-group"><legend><span>02</span> ¿Cuánto café querés?</legend><div class="choice-grid choice-grid--three">
+        <label class="choice"><input type="radio" name="intensidad" value="suave"><span class="choice__symbol">☀</span><b>Suave</b><small>Ligero</small></label>
+        <label class="choice"><input type="radio" name="intensidad" value="medio" checked><span class="choice__symbol">◐</span><b>Equilibrado</b><small>Balanceado</small></label>
+        <label class="choice"><input type="radio" name="intensidad" value="fuerte"><span class="choice__symbol">●</span><b>Intenso</b><small>Bien cafetero</small></label>
+      </div></fieldset>
+      <fieldset class="builder-group"><legend><span>03</span> Elegí tu estilo</legend><div class="choice-grid choice-grid--photo">
+        <label class="choice choice--photo"><input type="radio" name="estilo" value="latte" data-price="4500" checked><img src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?w=320&auto=format&fit=crop&q=80" alt="Café latte"><b>Latte</b><small>$ 4.500</small></label>
+        <label class="choice choice--photo"><input type="radio" name="estilo" value="capuchino" data-price="4800"><img src="https://images.unsplash.com/photo-1570968915860-54d5c301fa9f?w=320&auto=format&fit=crop&q=80" alt="Capuchino"><b>Capuchino</b><small>$ 4.800</small></label>
+        <label class="choice choice--photo"><input type="radio" name="estilo" value="mocha" data-price="5200"><img src="https://images.unsplash.com/photo-1578662996442-48f60103fc96?w=320&auto=format&fit=crop&q=80" alt="Café mocha"><b>Mocha</b><small>$ 5.200</small></label>
+        <label class="choice choice--photo"><input type="radio" name="estilo" value="blanco" data-price="5400"><img src="https://images.unsplash.com/photo-1534778101976-62847782c213?w=320&auto=format&fit=crop&q=80" alt="Mocha blanco"><b>Mocha blanco</b><small>$ 5.400</small></label>
+        <label class="choice choice--photo"><input type="radio" name="estilo" value="americano" data-price="3500"><img src="https://images.unsplash.com/photo-1517701604599-bb29b565090c?w=320&auto=format&fit=crop&q=80" alt="Café americano"><b>Americano</b><small>$ 3.500</small></label>
+        <label class="choice choice--photo"><input type="radio" name="estilo" value="flat" data-price="4600"><img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=320&auto=format&fit=crop&q=80" alt="Flat white"><b>Flat white</b><small>$ 4.600</small></label>
+      </div></fieldset>
+      <fieldset class="builder-group"><legend><span>04</span> Un sabor extra</legend><div class="choice-grid choice-grid--photo">
+        <label class="choice choice--photo"><input type="radio" name="sabor" value="vainilla" data-extra="1000" checked><img src="https://images.unsplash.com/photo-1599909533730-f9d3a9c3e5b1?w=320&auto=format&fit=crop&q=80" alt="Vainilla"><b>Vainilla</b><small>+ $300</small></label>
+        <label class="choice choice--photo"><input type="radio" name="sabor" value="caramelo" data-extra="1000"><img src="https://images.unsplash.com/photo-1580915411954-282cb1b0d780?w=320&auto=format&fit=crop&q=80" alt="Caramelo"><b>Caramelo</b><small>+ $300</small></label>
+        <label class="choice choice--photo"><input type="radio" name="sabor" value="avellana" data-extra="1000"><img src="https://images.unsplash.com/photo-1509460913899-515f1df34fea?w=320&auto=format&fit=crop&q=80" alt="Avellanas"><b>Avellana</b><small>+ $350</small></label>
+        <label class="choice choice--photo"><input type="radio" name="sabor" value="canela" data-extra="1000"><img src="https://images.unsplash.com/photo-1515543904379-3d757afe72e4?w=320&auto=format&fit=crop&q=80" alt="Canela"><b>Canela</b><small>+ $250</small></label>
+        <label class="choice choice--photo"><input type="radio" name="sabor" value="chocolate" data-extra="1000"><img src="https://images.unsplash.com/photo-1511381939415-e44015466834?w=320&auto=format&fit=crop&q=80" alt="Chocolate"><b>Chocolate</b><small>+ $350</small></label>
+        <label class="choice choice--photo"><input type="radio" name="sabor" value="ninguno" data-extra="0"><img src="https://images.unsplash.com/photo-1442512595331-e89e73853f31?w=320&auto=format&fit=crop&q=80" alt="Granos de café"><b>Sin extra</b><small>Incluido</small></label>
+      </div></fieldset>
+      <fieldset class="builder-group"><legend><span>05</span> Sumá algo para acompañar</legend><p class="builder-group__hint">Podés elegir más de uno y cambiar las cantidades.</p><div class="accompaniment-list">
+        <article class="accompaniment"><img src="https://images.unsplash.com/photo-1555507036-ab1f4038808a?w=240&auto=format&fit=crop&q=80" alt="Croissant"><div class="accompaniment__info"><b>Medialuna / croissant</b><small>$ 1.800 c/u</small></div><label class="quantity"><span class="sr-only">Cantidad de medialunas</span><input type="number" min="0" max="20" value="0" data-item="Croissant" data-price="2500"></label></article>
+        <article class="accompaniment"><img src="https://images.unsplash.com/photo-1606313564200-e75d5e30476c?w=240&auto=format&fit=crop&q=80" alt="Brownie de chocolate"><div class="accompaniment__info"><b>Brownie</b><small>$ 2.400 c/u</small></div><label class="quantity"><span class="sr-only">Cantidad de brownies</span><input type="number" min="0" max="20" value="0" data-item="Brownie" data-price="4000"></label></article>
+        <article class="accompaniment"><img src="https://images.unsplash.com/photo-1499636136210-6f4ee915583e?w=240&auto=format&fit=crop&q=80" alt="Cookie"><div class="accompaniment__info"><b>Cookie de chocolate</b><small>$ 1.600 c/u</small></div><label class="quantity"><span class="sr-only">Cantidad de cookies</span><input type="number" min="0" max="20" value="0" data-item="Cookie" data-price="2000"></label></article>
+        <article class="accompaniment"><img src="https://images.unsplash.com/photo-1608198093002-ad4e005484e7?w=240&auto=format&fit=crop&q=80" alt="Porción de budín"><div class="accompaniment__info"><b>Budín del día</b><small>$ 1.900 c/u</small></div><label class="quantity"><span class="sr-only">Cantidad de porciones de budín</span><input type="number" min="0" max="20" value="0" data-item="Budín" data-price="1900"></label></article>
+      </div></fieldset>
+      <div class="coffee-quantity"><label for="coffee-qty">Cantidad de cafés</label><input id="coffee-qty" type="number" min="1" max="20" value="1"><span>Podés pedir más de uno.</span></div>
+    </div>
+    <aside class="builder-preview" aria-label="Vista previa y resumen del pedido">
+      <div class="builder-preview__top"><span>EDICIÓN PERSONAL</span><span>MAX Nº 01</span></div><div class="cat-stamp" aria-hidden="true">🐈</div><p class="builder-preview__eyebrow">TU CREACIÓN</p>
+      <div class="glass-scene" id="glass-scene"><div class="pour-stream" aria-hidden="true"></div><div class="glass" id="coffee-glass"><div class="glass__foam"></div><div class="glass__coffee"></div><div class="glass__milk"></div><div class="glass__topping" aria-hidden="true"></div><div class="glass__logo">M<span>🐾</span></div></div><div class="scene-accompaniments" id="scene-accompaniments" aria-label="Acompañamientos elegidos"></div><div class="glass-shadow"></div><div class="ingredient-fall" aria-hidden="true">✦</div></div>
+      <h3 class="preview-title" id="preview-title">Tu café MAX</h3>
+      <div class="preview-lines"><p>Leche <strong id="summary-milk">entera</strong></p><p>Intensidad <strong id="summary-strength">equilibrada</strong></p><p>Estilo <strong id="summary-style">latte</strong></p><p>Sabor <strong id="summary-flavor">vainilla</strong></p><p>Acompañamientos <strong id="summary-accompaniments">ninguno</strong></p></div>
+      <div class="order-total"><div><span>Café</span><strong id="coffee-subtotal">$ 4.500</strong></div><div><span>Extras y acompañamientos</span><strong id="extras-subtotal">$ 300</strong></div><div class="order-total__grand"><span>Total estimado</span><strong id="order-total">$ 4.800</strong></div></div>
+      <button class="button button--dark builder-submit" id="order-button" type="button">Quiero probarlo ↗</button>
+      <p class="preview-note">Una combinación hecha por vos y aprobada por Max. 🐾</p>
+      <p class="price-note">Precios ilustrativos en pesos argentinos. Se pueden editar en el archivo HTML.</p>
+    </aside>
+  </div>
+</div></section>
+<section class="menu-section menu-section--alt"><div class="container menu-section__layout"><div><p class="eyebrow">PARA ACOMPAÑAR</p><h2 class="section-title">Un mimo<br><em>para tu pausa.</em></h2><p class="menu-section__description">Algo dulce o salado para disfrutar junto a tu café.</p></div><div class="menu-list"><article class="menu-item"><div><h3>Medialunas</h3><p>Clásicas, doradas y recién horneadas.</p></div><span>Favoritas</span></article><article class="menu-item"><div><h3>Brownie</h3><p>Chocolate intenso, húmedo y casero.</p></div><span>Dulce</span></article><article class="menu-item"><div><h3>Cookie de chocolate</h3><p>Crocante por fuera, suave por dentro.</p></div><span>Del día</span></article><article class="menu-item"><div><h3>Budín del día</h3><p>Una receta casera para compartir.</p></div><span>Casero</span></article></div></div></section>
+<section class="center-cta section"><p class="eyebrow">MAX TE ESPERA · 🐈</p><h2 class="section-title">Tu próxima pausa<br><em>empieza acá.</em></h2><a class="button button--dark" href="contacto.html">Encontranos</a></section>
+</main>
+<footer class="footer"><div class="footer__main container"><a class="logo logo--footer" href="index.html"><span class="logo__mark">M.</span><span class="logo__text">MAX CAFÉ<small>COFFEE HOUSE</small></span></a><p>Una pausa con sentido.<br>Un café hecho con dedicación.</p><div class="footer__links"><a href="index.html">Inicio</a><a href="nosotros.html">Nosotros</a><a href="contacto.html">Contacto</a></div></div><div class="footer__bottom container"><span>© 2026 MAX CAFÉ</span><span>TUCUMÁN · ARGENTINA</span></div></footer>
+
+<dialog class="order-dialog" id="order-dialog" aria-labelledby="dialog-title"><div class="order-dialog__content"><button class="dialog-close" type="button" data-close-dialog aria-label="Cerrar">×</button><p class="eyebrow">CASI LISTO · MAX CAFÉ</p><h2 id="dialog-title">¿Cómo querés disfrutarlo?</h2><p>Elegí dónde vas a recibir tu pedido.</p><div class="order-dialog__choices"><button class="order-mode" type="button" data-mode="Para llevar a casa"><span>↗</span><b>Para llevar a casa</b><small>Tu café, listo para llevar.</small></button><button class="order-mode" type="button" data-mode="Consumir en el local"><span>☕</span><b>Consumir en el local</b><small>Te esperamos en MAX CAFÉ.</small></button></div></div></dialog>
+<dialog class="order-dialog order-dialog--success" id="success-dialog" aria-labelledby="success-title"><div class="success-cat" role="img" aria-label="Gato descansando"></div><div class="success-content"><p class="eyebrow">MAX CAFÉ · 🐾</p><h2 id="success-title">¡Listo, tu orden está pedida!</h2><p id="success-detail">Elegiste consumir en el local.</p><p class="success-total" id="success-total"></p><button class="button button--dark" type="button" data-close-success>¡Genial!</button><small>Demostración escolar: el pedido no se envía a un sistema real.</small></div></dialog>
+</body></html>
